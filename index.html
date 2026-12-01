@@ -76,7 +76,7 @@
   .subline{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12.5px;color:var(--text-3);margin-bottom:18px}
   .subline .sep{width:3px;height:3px;border-radius:50%;background:var(--text-3);opacity:.6}
   .subline .stamp{display:inline-flex;align-items:center;gap:6px;color:var(--text-2)}
-  .live{width:6px;height:6px;border-radius:50%;background:var(--good);animation:pulse 2.4s ease-in-out infinite}
+  .pulse-dot{width:6px;height:6px;border-radius:50%;background:var(--good);animation:pulse 2.4s ease-in-out infinite}
   @keyframes pulse{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(55,214,122,.45)}50%{opacity:.55;box-shadow:0 0 0 5px rgba(55,214,122,0)}}
 
   /* ── 날씨 ── */
@@ -226,7 +226,7 @@
   .reveal{animation:up .5s cubic-bezier(.22,.8,.3,1) both}
   @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
   @media (prefers-reduced-motion:reduce){
-    .reveal{animation:none}.live{animation:none}.skel{animation:none}
+    .reveal{animation:none}.pulse-dot{animation:none}.skel{animation:none}
   }
   @media (min-width:520px){
     .kpi{grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -310,7 +310,7 @@
         <div class="brand"><span class="dot"></span><b>Malia</b> AI 비서실</div>
         <h1>현황판</h1>
         <div class="subline">
-          <span class="stamp"><span class="live"></span>업데이트 ${esc(d.updated_at||'')}</span>
+          <span class="stamp"><span class="pulse-dot"></span>업데이트 ${esc(d.updated_at||'')}</span>
           <span class="sep"></span>
           <span>${esc(d.date_label||'')}</span>
         </div>
