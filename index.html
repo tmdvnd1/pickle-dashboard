@@ -175,16 +175,17 @@
   .cname{flex:1;min-width:0}
   .cname .n{font-size:14.5px;font-weight:650;letter-spacing:-0.02em;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .cname .h{font-size:11.5px;color:var(--text-3);display:block;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .cstat{
-    display:block;margin-top:10px;font-size:12px;font-weight:650;letter-spacing:-0.01em;
+  .cname .s{
+    display:block;margin-top:4px;font-size:12px;font-weight:650;letter-spacing:-0.01em;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
   }
-  .cstat i{
-    display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:7px;
-    vertical-align:1px;background:currentColor;
+  .cname .s::before{
+    content:"";display:inline-block;width:6px;height:6px;border-radius:50%;
+    margin-right:7px;vertical-align:1px;background:currentColor;
   }
-  .cstat.live{color:#8ff0b3}
-  .cstat.watch{color:#ffd08a}
-  .cstat.neutral{color:#b9c6e0}
+  .cname .s.live{color:#8ff0b3}
+  .cname .s.watch{color:#ffd08a}
+  .cname .s.neutral{color:#b9c6e0}
   .metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 10px;margin-top:13px}
   .m{background:rgba(255,255,255,.032);border:1px solid var(--line-soft);border-radius:11px;padding:8px 10px;min-width:0}
   .m .ml{font-size:10.5px;color:var(--text-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -283,9 +284,9 @@
         <div class="cname">
           <span class="n">${esc(c.name)}</span>
           <span class="h">${esc(c.handle||'')}</span>
+          <span class="s ${esc(st.tone)}">${esc(st.text)}</span>
         </div>
       </div>
-      <div class="cstat ${esc(st.tone)}"><i></i>${esc(st.text)}</div>
       <div class="metrics">${metrics}</div>
       ${c.note ? `<div class="cnote">${esc(c.note)}</div>` : ''}
     </article>`;
