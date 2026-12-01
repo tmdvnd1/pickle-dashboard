@@ -1,0 +1,173 @@
+{
+  "updated_at": "2026-12-01 12:52 KST",
+  "date_label": "2026년 12월 1일 화요일",
+  "weather": {
+    "place": "수원 · 서둔동",
+    "summary": "맑음",
+    "temp_min": 3,
+    "temp_max": 12,
+    "condition": "sunny",
+    "dust": {
+      "label": "오전 미세먼지 나쁨",
+      "level": "bad",
+      "pm10": 81,
+      "pm25": 56
+    }
+  },
+  "kpi": [
+    {
+      "label": "KDP 출간",
+      "value": "12",
+      "unit": "권 Live",
+      "hint": "영문 6 · 한국어 2 · 스페인어 4",
+      "tone": "good"
+    },
+    {
+      "label": "이번 달 수익",
+      "value": "0",
+      "unit": "원",
+      "hint": "11월 마감 $0.00 · 12월 0건",
+      "tone": "muted"
+    },
+    {
+      "label": "크몽 서비스",
+      "value": "1",
+      "unit": "판매중 · 1 심사",
+      "hint": "1호기 10,000원 · 2호기 10,000원~",
+      "tone": "watch"
+    },
+    {
+      "label": "운영 채널",
+      "value": "7",
+      "unit": "개",
+      "hint": "KDP · 크몽 · 블로그2 · 유튜브2 · 스레드 · 쿠팡",
+      "tone": "neutral"
+    }
+  ],
+  "today": {
+    "date": "12/01",
+    "completed": [
+      {
+        "title": "전세보증보험료 환급 블로그 2편 분리 발행",
+        "detail": "네이버 알콩노트 · 티스토리 콩이의 알콩노트 동시 발행",
+        "tag": "블로그"
+      },
+      {
+        "title": "티스토리 네이버 서치어드바이저 등록 · 수집요청",
+        "detail": "수집 요청 4건 완료",
+        "tag": "SEO"
+      },
+      {
+        "title": "크몽 2호기 심사 제출",
+        "detail": "#886054 · 10,000원~",
+        "tag": "크몽"
+      },
+      {
+        "title": "Author Central 12권 전원 연결 확인",
+        "detail": "출간 12권 저자 계정 연결 점검",
+        "tag": "KDP"
+      }
+    ]
+  },
+  "channels": [
+    {
+      "id": "kdp",
+      "name": "아마존 KDP",
+      "handle": "필명 J. Hun",
+      "accent": "#ff9f0a",
+      "glyph": "📚",
+      "status": { "text": "12권 Live", "tone": "live" },
+      "metrics": [
+        { "label": "출간", "value": "12권", "sub": "영문 6 · 한국어 2 · 스페인어 4" },
+        { "label": "최저가 적용", "value": "$5.99 / $6.49", "sub": "한국어 $7.99" },
+        { "label": "A+ 콘텐츠", "value": "4권 승인", "sub": "스페인어 2권 18:10 확인" },
+        { "label": "11월 마감", "value": "$0.00", "sub": "12월 0건" }
+      ],
+      "note": "최저가·A+ 반영 완료. 스페인어 2권 노출 확인 대기."
+    },
+    {
+      "id": "kmong",
+      "name": "크몽",
+      "handle": "조용한오리3271",
+      "accent": "#00c471",
+      "glyph": "🧾",
+      "status": { "text": "1 판매중 · 1 심사", "tone": "watch" },
+      "metrics": [
+        { "label": "1호기 #848931", "value": "판매중", "sub": "10,000원" },
+        { "label": "2호기 #886054", "value": "승인 대기", "sub": "10,000원~" }
+      ],
+      "note": "2호기 심사 결과는 영업일 7일 이내 통보."
+    },
+    {
+      "id": "naver",
+      "name": "네이버 블로그",
+      "handle": "알콩노트",
+      "accent": "#03c75a",
+      "glyph": "💚",
+      "status": { "text": "운영중", "tone": "neutral" },
+      "metrics": [
+        { "label": "전일 방문", "value": "2뷰", "sub": "" },
+        { "label": "브랜드커넥트", "value": "클릭 26", "sub": "11월 0원" },
+        { "label": "크리에이터샵", "value": "46개", "sub": "0원" }
+      ],
+      "note": "신규 2편 발행분 유입 추적 중."
+    },
+    {
+      "id": "tistory",
+      "name": "티스토리",
+      "handle": "콩이의 알콩노트",
+      "accent": "#ff5a4d",
+      "glyph": "🍑",
+      "status": { "text": "애드센스 재심사 대기", "tone": "watch" },
+      "metrics": [
+        { "label": "전일 방문", "value": "0뷰", "sub": "" },
+        { "label": "서치어드바이저", "value": "수집 4건", "sub": "등록 완료" },
+        { "label": "애드센스", "value": "재심사 대기", "sub": "" }
+      ],
+      "note": "색인 반영과 유입 변화를 계속 확인."
+    },
+    {
+      "id": "youtube",
+      "name": "유튜브",
+      "handle": "@Thinkleact · @NyangMoments",
+      "accent": "#ff3b30",
+      "glyph": "▶️",
+      "status": { "text": "2채널 운영", "tone": "neutral" },
+      "metrics": [
+        { "label": "Thinkleact", "value": "구독 25", "sub": "48시간 3뷰" },
+        { "label": "NyangMoments", "value": "구독 14", "sub": "48시간 9뷰" }
+      ],
+      "note": "쇼츠 업로드 파이프라인 자동 운영 중."
+    },
+    {
+      "id": "threads",
+      "name": "스레드",
+      "handle": "@kongi.alkongnote",
+      "accent": "#b18cff",
+      "glyph": "🧵",
+      "status": { "text": "일상글 운영", "tone": "neutral" },
+      "metrics": [
+        { "label": "팔로워", "value": "16명", "sub": "" }
+      ],
+      "note": "일상글 + 댓글 쿠팡 링크 방식 유지."
+    },
+    {
+      "id": "coupang",
+      "name": "쿠팡 파트너스",
+      "handle": "알콩노트 링크 운영",
+      "accent": "#f5a623",
+      "glyph": "🛒",
+      "status": { "text": "링크 배포중", "tone": "neutral" },
+      "metrics": [
+        { "label": "전일 클릭", "value": "2", "sub": "" },
+        { "label": "전일 수익", "value": "0원", "sub": "" }
+      ],
+      "note": "클릭 대비 전환 없음. 링크 배치 점검 구간."
+    }
+  ],
+  "pending": [
+    { "title": "KDP 스페인어 2권 A+ 노출 확인", "when": "오늘 18:10", "tone": "today" },
+    { "title": "크몽 2호기 #886054 심사 결과", "when": "영업일 7일 이내", "tone": "wait" },
+    { "title": "티스토리 색인 · 유입 추적", "when": "계속", "tone": "track" }
+  ]
+}
