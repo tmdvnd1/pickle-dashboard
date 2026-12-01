@@ -1,4 +1,4 @@
-const CACHE = 'malia-dashboard-v1';
+const CACHE = 'malia-dashboard-v2';
 const SHELL = [
   './',
   './index.html',
