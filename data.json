@@ -1,18 +1,12 @@
 {
-  "updated_at": "2026-12-02 07:40 KST",
-  "date_label": "2026년 12월 2일 수요일",
+  "updated_at": "2026-12-03 07:40 KST",
+  "date_label": "2026년 12월 3일 목요일",
   "weather": {
     "place": "수원 · 서둔동",
-    "summary": "흐림",
-    "temp_min": 1,
-    "temp_max": 15,
-    "condition": "cloudy",
-    "dust": {
-      "label": "미세먼지 좋음",
-      "level": "good",
-      "pm10": 11,
-      "pm25": 13
-    }
+    "summary": "비 온 뒤 흐림",
+    "temp_min": 3,
+    "temp_max": 12,
+    "condition": "rain"
   },
   "kpi": [
     {
@@ -26,15 +20,15 @@
       "label": "이번 달 수익",
       "value": "0",
       "unit": "원",
-      "hint": "11월 마감 $0.00 · 12월 0건",
+      "hint": "12월 주문 0 · 11월 마감 $0.00",
       "tone": "muted"
     },
     {
       "label": "크몽 서비스",
-      "value": "1",
-      "unit": "판매중 · 1 심사",
-      "hint": "1호기 10,000원 · 2호기 10,000원~",
-      "tone": "watch"
+      "value": "2",
+      "unit": "판매중",
+      "hint": "2호기 12-02 승인 · 각 10,000원~",
+      "tone": "good"
     },
     {
       "label": "운영 채널",
@@ -45,12 +39,17 @@
     }
   ],
   "today": {
-    "date": "12/02",
+    "date": "12/03",
     "completed": [
       {
         "title": "전 채널 모닝 스캔 · 현황판 갱신",
         "detail": "KDP · 유튜브2 · 블로그2 · 크몽 · 쿠팡 · 스레드 실측",
         "tag": "스캔"
+      },
+      {
+        "title": "크몽 2호기 #886054 승인 확인",
+        "detail": "12-02 승인 · 판매중 2개",
+        "tag": "크몽"
       }
     ]
   },
@@ -64,8 +63,8 @@
       "status": { "text": "12권 Live", "tone": "live" },
       "metrics": [
         { "label": "출간", "value": "12권", "sub": "영문 6 · 한국어 2 · 스페인어 4" },
-        { "label": "최저가 적용", "value": "$5.99 / $6.49", "sub": "한국어 $7.99" },
-        { "label": "12월 판매", "value": "0건", "sub": "12-01 주문 0 · KENP 0" },
+        { "label": "12월 판매", "value": "0건", "sub": "eBook 0 · Paperback 0" },
+        { "label": "12-02 판매", "value": "0건", "sub": "주문 0 · KENP 0" },
         { "label": "11월 마감", "value": "$0.00", "sub": "전 도서 0.00" }
       ],
       "note": "12권 전량 Live 유지. 12월 첫 주문 대기."
@@ -76,12 +75,13 @@
       "handle": "조용한오리3271",
       "accent": "#00c471",
       "glyph": "🧾",
-      "status": { "text": "1 판매중 · 1 심사", "tone": "watch" },
+      "status": { "text": "2 판매중", "tone": "live" },
       "metrics": [
         { "label": "1호기 #848931", "value": "판매중", "sub": "10,000원" },
-        { "label": "2호기 #886054", "value": "승인 대기", "sub": "10,000원~" }
+        { "label": "2호기 #886054", "value": "판매중", "sub": "12-02 승인 · 10,000원~" },
+        { "label": "등록", "value": "2/100", "sub": "비승인 0" }
       ],
-      "note": "#886054 영업일 7일 이내 통보 · 반려 사유 없음."
+      "note": "2호기 승인 완료. 첫 판매·문의 대기."
     },
     {
       "id": "naver",
@@ -91,11 +91,12 @@
       "glyph": "💚",
       "status": { "text": "운영중", "tone": "neutral" },
       "metrics": [
-        { "label": "전일 방문", "value": "6뷰", "sub": "순방문 6" },
-        { "label": "브랜드커넥트", "value": "클릭 5", "sub": "12-01 · 수익 0원" },
-        { "label": "크리에이터샵", "value": "46개", "sub": "0원" }
+        { "label": "12-02 조회", "value": "1뷰", "sub": "순방문 1 · Daum 검색 1" },
+        { "label": "브랜드커넥트", "value": "클릭 6", "sub": "12-02 · 수익 0원" },
+        { "label": "크리에이터샵", "value": "46개", "sub": "0원" },
+        { "label": "12월 발행", "value": "6편", "sub": "12-02 3편" }
       ],
-      "note": "전세보증보험 글 5뷰. 검색 유입은 아직 0."
+      "note": "12-02 발행 3편. 유입은 Daum 검색 1건."
     },
     {
       "id": "tistory",
@@ -105,11 +106,12 @@
       "glyph": "🍑",
       "status": { "text": "애드센스 재심사 대기", "tone": "watch" },
       "metrics": [
-        { "label": "전일 방문", "value": "2뷰", "sub": "누적 109" },
-        { "label": "유입", "value": "0", "sub": "검색·SNS 전부 0" },
+        { "label": "어제 방문", "value": "8", "sub": "오늘 0" },
+        { "label": "누적 방문", "value": "117", "sub": "전체 글 101" },
+        { "label": "최신 발행", "value": "12-02", "sub": "4시간 근무 휴게시간" },
         { "label": "애드센스", "value": "재심사 대기", "sub": "" }
       ],
-      "note": "색인 반영과 유입 변화를 계속 확인."
+      "note": "전일 대비 방문 2→8. 색인·유입 추적 계속."
     },
     {
       "id": "youtube",
@@ -119,10 +121,10 @@
       "glyph": "▶️",
       "status": { "text": "2채널 운영", "tone": "neutral" },
       "metrics": [
-        { "label": "Thinkleact", "value": "구독 14", "sub": "48시간 5뷰" },
-        { "label": "NyangMoments", "value": "구독 25", "sub": "48시간 18뷰" }
+        { "label": "Thinkleact", "value": "구독 14", "sub": "48시간 5뷰 · 28일 7.5천" },
+        { "label": "NyangMoments", "value": "구독 25", "sub": "48시간 25뷰 · 28일 5.5만" }
       ],
-      "note": "냥모먼트 28일 5.5만 조회 · 124시간 시청."
+      "note": "냥모먼트 28일 5.5만 조회 · 124.2시간 시청."
     },
     {
       "id": "threads",
@@ -132,9 +134,9 @@
       "glyph": "🧵",
       "status": { "text": "일상글 운영", "tone": "neutral" },
       "metrics": [
-        { "label": "팔로워", "value": "16명", "sub": "" }
+        { "label": "팔로워", "value": "16명", "sub": "변동 없음" }
       ],
-      "note": "전일 일상 5~6건 + 쿠팡 링크 3건 발행."
+      "note": "전일 일상 3건 + 쿠팡 링크 2건. 반응 0~1."
     },
     {
       "id": "coupang",
@@ -144,16 +146,16 @@
       "glyph": "🛒",
       "status": { "text": "링크 배포중", "tone": "neutral" },
       "metrics": [
-        { "label": "전일 클릭", "value": "1", "sub": "12-01" },
-        { "label": "전일 수익", "value": "0원", "sub": "구매 0" }
+        { "label": "12-02 클릭", "value": "0", "sub": "구매 0" },
+        { "label": "12-02 수익", "value": "0원", "sub": "전환 0%" }
       ],
-      "note": "클릭 대비 전환 없음. 링크 배치 점검 구간."
+      "note": "12-01 클릭 1 이후 신규 클릭 없음."
     }
   ],
   "pending": [
-    { "title": "크몽 2호기 #886054 심사 결과", "when": "영업일 7일 이내", "tone": "wait" },
-    { "title": "티스토리 색인 · 유입 추적", "when": "계속", "tone": "track" },
+    { "title": "크몽 2호기 첫 판매·문의", "when": "계속", "tone": "track" },
     { "title": "KDP 12월 첫 주문 · KENP 추적", "when": "계속", "tone": "track" },
+    { "title": "티스토리 색인 · 유입 추적", "when": "계속", "tone": "track" },
     { "title": "오늘 블로그 글감 3건 중 발행 선택", "when": "오늘", "tone": "today" }
   ]
 }
