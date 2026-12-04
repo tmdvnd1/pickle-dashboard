@@ -1,12 +1,17 @@
 {
-  "updated_at": "2026-12-04 07:45 KST",
-  "date_label": "2026년 12월 4일 금요일",
+  "updated_at": "2026-12-05 07:55 KST",
+  "date_label": "2026년 12월 5일 토요일",
   "weather": {
     "place": "수원 · 서둔동",
-    "summary": "맑음 · 아침 안개·살얼음 주의",
-    "temp_min": 1,
+    "summary": "폭우 · 오전 10시부터 비, 오후 1~3시 강한 비",
+    "temp_min": 4,
     "temp_max": 11,
-    "condition": "clear"
+    "condition": "rain",
+    "dust": {
+      "label": "대기질 정보 없음 (천천동 측정소 통신장애)",
+      "pm10": "—",
+      "pm25": "—"
+    }
   },
   "kpi": [
     {
@@ -20,14 +25,14 @@
       "label": "이번 달 수익",
       "value": "0",
       "unit": "원",
-      "hint": "12월 주문 0 · 11월 마감 $0.00",
+      "hint": "12월 MTD 판매 0 · 쿠팡 12-04 0원",
       "tone": "muted"
     },
     {
       "label": "크몽 서비스",
       "value": "2",
       "unit": "판매중",
-      "hint": "거래·문의 0건",
+      "hint": "거래·문의·메시지 0건",
       "tone": "good"
     },
     {
@@ -39,17 +44,32 @@
     }
   ],
   "today": {
-    "date": "12/04",
+    "date": "12/05",
     "completed": [
       {
-        "title": "전 채널 모닝 스캔 · 현황판 갱신",
-        "detail": "KDP · 유튜브2 · 블로그2 · 크몽 · 쿠팡 · 스레드 실측",
+        "title": "전 채널 모닝 스캔 완료",
+        "detail": "메일·드라이브·KDP·유튜브2·티스토리·크몽·쿠팡·스레드 실측 (07:25~07:50)",
         "tag": "스캔"
       },
       {
-        "title": "네이버 2단계 인증 재발송 대기",
-        "detail": "블로그 통계·브랜드커넥트는 승인 후 확인",
-        "tag": "네이버"
+        "title": "KDP 12권 전량 Live 확인",
+        "detail": "12월 MTD 판매 0건 · 11월 마감 $0.00 · 12-04 0건",
+        "tag": "KDP"
+      },
+      {
+        "title": "유튜브 2채널 실측",
+        "detail": "Thinkleact 48시간 3뷰 · 냥모먼트 48시간 16뷰",
+        "tag": "유튜브"
+      },
+      {
+        "title": "오늘 글감 3종 확정",
+        "detail": "2027 최저임금 1만700원 · 자동차세 2기분(12/16~31) · 연말정산 미리보기(~12/18)",
+        "tag": "블로그"
+      },
+      {
+        "title": "현황판 갱신 · 배포",
+        "detail": "12-05 07:55 기준 7개 채널 반영",
+        "tag": "현황판"
       }
     ]
   },
@@ -60,14 +80,33 @@
       "handle": "필명 J. Hun",
       "accent": "#ff9f0a",
       "glyph": "📚",
-      "status": { "text": "12권 Live", "tone": "live" },
+      "status": {
+        "text": "12권 Live",
+        "tone": "live"
+      },
       "metrics": [
-        { "label": "출간", "value": "12권", "sub": "영문 6 · 한국어 2 · 스페인어 4" },
-        { "label": "12월 판매", "value": "0건", "sub": "eBook 0 · Paperback 0" },
-        { "label": "12-03 판매", "value": "0건", "sub": "주문 0 · KENP 0" },
-        { "label": "11월 마감", "value": "$0.00", "sub": "전 도서 0.00" }
+        {
+          "label": "출간",
+          "value": "12권",
+          "sub": "영문 6 · 한국어 2 · 스페인어 4"
+        },
+        {
+          "label": "12월 MTD",
+          "value": "0건",
+          "sub": "로열티 $0.00"
+        },
+        {
+          "label": "12-04 판매",
+          "value": "0건",
+          "sub": "주문 0 · KENP 0"
+        },
+        {
+          "label": "11월 마감",
+          "value": "$0.00",
+          "sub": "전 도서 0.00"
+        }
       ],
-      "note": "12권 전량 Live 유지. 12월 들어 첫 주문 0건."
+      "note": "12권 전량 Live 유지(2페이지 모두 Live). 12월 들어 첫 주문 0건, 4일 연속 0. eBook Month-to-Date 화면 'You have no sales to report'."
     },
     {
       "id": "kmong",
@@ -75,13 +114,33 @@
       "handle": "조용한오리3271",
       "accent": "#00c471",
       "glyph": "🧾",
-      "status": { "text": "2 판매중", "tone": "live" },
+      "status": {
+        "text": "2 판매중",
+        "tone": "live"
+      },
       "metrics": [
-        { "label": "1호기 #848931", "value": "판매중", "sub": "10,000원" },
-        { "label": "2호기 #886054", "value": "판매중", "sub": "12-02 승인 · 10,000원~" },
-        { "label": "거래", "value": "0건", "sub": "진행·완료·취소 0" }
+        {
+          "label": "1호기 #848931",
+          "value": "판매중",
+          "sub": "엑셀 반복 업무 실습"
+        },
+        {
+          "label": "2호기 #886054",
+          "value": "판매중",
+          "sub": "1호기 페이지 '다른 서비스'에 노출"
+        },
+        {
+          "label": "거래",
+          "value": "0건",
+          "sub": "리뷰 0"
+        },
+        {
+          "label": "메시지",
+          "value": "0건",
+          "sub": "응답률 0%"
+        }
       ],
-      "note": "승인 전 0 · 비승인 0. 첫 판매·문의 대기."
+      "note": "두 서비스 모두 공개 페이지 노출(구매 버튼 정상). 문의·메시지 0, 거래 0 유지."
     },
     {
       "id": "naver",
@@ -89,14 +148,33 @@
       "handle": "알콩노트",
       "accent": "#03c75a",
       "glyph": "💚",
-      "status": { "text": "통계 미확인", "tone": "watch" },
+      "status": {
+        "text": "로그인 확인 필요",
+        "tone": "watch"
+      },
       "metrics": [
-        { "label": "오늘 방문", "value": "0", "sub": "전체 271" },
-        { "label": "이웃", "value": "12명", "sub": "" },
-        { "label": "12월 발행", "value": "7편", "sub": "12-03 1편" },
-        { "label": "브랜드커넥트", "value": "미확인", "sub": "2단계 인증" }
+        {
+          "label": "전체 글",
+          "value": "155편",
+          "sub": "공개 페이지 기준"
+        },
+        {
+          "label": "최근 발행",
+          "value": "22시간 전",
+          "sub": "월세 세액공제 · 구글 외부결제"
+        },
+        {
+          "label": "공감",
+          "value": "0",
+          "sub": "최근 2편"
+        },
+        {
+          "label": "통계·수익",
+          "value": "미확인",
+          "sub": "보안 확인(영수증) 차단"
+        }
       ],
-      "note": "12-03 '최적요금제 고지 의무' 1편 발행. 상세 통계는 로그인 후 확인."
+      "note": "네이버 로그인에 '영수증 보안 확인'(자동화 차단)이 떠 방문자·유입 키워드·브랜드커넥트·크리에이터샵 수익은 확인하지 못함. 공개 수치만 반영."
     },
     {
       "id": "tistory",
@@ -104,14 +182,33 @@
       "handle": "콩이의 알콩노트",
       "accent": "#ff5a4d",
       "glyph": "🍑",
-      "status": { "text": "애드센스 재심사 대기", "tone": "watch" },
+      "status": {
+        "text": "애드센스 재심사 대기",
+        "tone": "watch"
+      },
       "metrics": [
-        { "label": "12-03 조회", "value": "1", "sub": "방문 1 · -7" },
-        { "label": "누적", "value": "조회 118", "sub": "방문 68" },
-        { "label": "구독자", "value": "1명", "sub": "" },
-        { "label": "유입", "value": "직접 1", "sub": "PC 100%" }
+        {
+          "label": "12-04 조회",
+          "value": "6",
+          "sub": "방문자 6"
+        },
+        {
+          "label": "누적",
+          "value": "조회 124",
+          "sub": "방문자 74"
+        },
+        {
+          "label": "구독자",
+          "value": "2명",
+          "sub": "12-04 기준 1 → +1"
+        },
+        {
+          "label": "인기글",
+          "value": "없음",
+          "sub": "어제 유입 전 채널 0"
+        }
       ],
-      "note": "12-03 인기글 없음. 색인·유입 추적 계속."
+      "note": "12-04 조회 6·방문 6. 검색·SNS·기타 유입 모두 0으로, 어제 발행한 /106·/107은 아직 유입 전."
     },
     {
       "id": "youtube",
@@ -119,12 +216,33 @@
       "handle": "@Thinkleact · @NyangMoments",
       "accent": "#ff3b30",
       "glyph": "▶️",
-      "status": { "text": "2채널 운영", "tone": "neutral" },
+      "status": {
+        "text": "2채널 운영",
+        "tone": "neutral"
+      },
       "metrics": [
-        { "label": "Thinkleact", "value": "구독 14", "sub": "48시간 2뷰 · 28일 6.6천" },
-        { "label": "NyangMoments", "value": "구독 25", "sub": "48시간 16뷰 · 28일 5.5만" }
+        {
+          "label": "Thinkleact",
+          "value": "구독 14",
+          "sub": "48시간 3뷰 · 28일 6.1천"
+        },
+        {
+          "label": "NyangMoments",
+          "value": "구독 25",
+          "sub": "48시간 16뷰 · 28일 5.5만"
+        },
+        {
+          "label": "Thinkleact 28일",
+          "value": "13.1시간",
+          "sub": "시청 시간"
+        },
+        {
+          "label": "냥모먼트 28일",
+          "value": "124.3시간",
+          "sub": "시청 시간"
+        }
       ],
-      "note": "냥모먼트 28일 124.3시간 시청. 48시간 조회는 양 채널 모두 감소."
+      "note": "냥모먼트가 48시간 16뷰로 채널 견인(상위 '알밤로 열심히' 6뷰). 12-04 저녁 올린 신규 쇼츠는 11시간째 0뷰. Thinkleact는 48시간 3뷰로 최저 수준."
     },
     {
       "id": "threads",
@@ -132,12 +250,28 @@
       "handle": "@kongi.alkongnote",
       "accent": "#b18cff",
       "glyph": "🧵",
-      "status": { "text": "일상글 운영", "tone": "neutral" },
+      "status": {
+        "text": "일상글 운영",
+        "tone": "neutral"
+      },
       "metrics": [
-        { "label": "팔로워", "value": "16명", "sub": "변동 없음" },
-        { "label": "최근 글", "value": "4건", "sub": "일상 2 · 쿠팡 2" }
+        {
+          "label": "팔로워",
+          "value": "16명",
+          "sub": "변동 없음"
+        },
+        {
+          "label": "최근 글",
+          "value": "6건",
+          "sub": "19시간 전 2건 · 12-04 4건"
+        },
+        {
+          "label": "댓글",
+          "value": "1·1·2·1",
+          "sub": "좋아요 표시 0"
+        }
       ],
-      "note": "반응 좋아요 1·1. 신규 유입 없음."
+      "note": "12-04 일상 2건 + 쿠팡 링크 2건 발행. 댓글은 붙지만 좋아요·신규 팔로우는 없음."
     },
     {
       "id": "coupang",
@@ -145,18 +279,60 @@
       "handle": "알콩노트 링크 운영",
       "accent": "#f5a623",
       "glyph": "🛒",
-      "status": { "text": "링크 배포중", "tone": "neutral" },
+      "status": {
+        "text": "링크 배포중",
+        "tone": "neutral"
+      },
       "metrics": [
-        { "label": "12-03 클릭", "value": "0", "sub": "구매 0" },
-        { "label": "12-03 수익", "value": "0원", "sub": "전환 0%" }
+        {
+          "label": "12-04 클릭",
+          "value": "0",
+          "sub": "구매 0 · ₩0"
+        },
+        {
+          "label": "일별 카드",
+          "value": "클릭 1",
+          "sub": "최신 집계 · 12-05 추정"
+        },
+        {
+          "label": "이번 달",
+          "value": "0클릭",
+          "sub": "12-04 갱신 기준"
+        },
+        {
+          "label": "전환율",
+          "value": "0.00%",
+          "sub": "수익 ₩0"
+        }
       ],
-      "note": "12월 누적 클릭 0. 12-03 클릭 없음."
+      "note": "12-04 리포트는 0클릭. 홈 '일별 실적' 카드만 클릭 1로 잡혀 12-05 들어 첫 클릭이 발생한 것으로 보임(추정)."
     }
   ],
   "pending": [
-    { "title": "네이버 블로그 통계 · 브랜드커넥트 확인", "when": "2단계 인증 후", "tone": "today" },
-    { "title": "크몽 첫 판매·문의", "when": "계속", "tone": "track" },
-    { "title": "KDP 12월 첫 주문 · KENP 추적", "when": "계속", "tone": "track" },
-    { "title": "오늘 블로그 글감 3건 중 발행 선택", "when": "오늘", "tone": "today" }
+    {
+      "title": "네이버 블로그 통계·브랜드커넥트(보안 확인 차단)",
+      "when": "확인 필요",
+      "tone": "today"
+    },
+    {
+      "title": "오늘 글감 3종 중 발행 선택",
+      "when": "오늘",
+      "tone": "today"
+    },
+    {
+      "title": "쿠팡 클릭 1 → 구매 전환 추적",
+      "when": "계속",
+      "tone": "track"
+    },
+    {
+      "title": "크몽 첫 판매·문의",
+      "when": "계속",
+      "tone": "track"
+    },
+    {
+      "title": "KDP 12월 첫 주문 · KENP",
+      "when": "계속",
+      "tone": "track"
+    }
   ]
 }
